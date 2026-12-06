@@ -48,7 +48,7 @@ CSS = """
     background: #F7F9F7; color: #334155;
 }
 [data-testid="stHeader"] { background: #F7F9F7; }
-.block-container { max-width: 1280px; padding-top: 2rem; padding-bottom: 3rem; }
+.block-container { max-width: 1280px; padding-top: 4rem; padding-bottom: 3rem; }
 h1, h2, h3 { color: #1B4332; letter-spacing: -0.025em; }
 h1 { font-size: 2.1rem !important; }
 [data-testid="stVerticalBlockBorderWrapper"] > div {
